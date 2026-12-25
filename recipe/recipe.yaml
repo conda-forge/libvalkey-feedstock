@@ -13,7 +13,7 @@ source:
   sha256: "1d3db68ff94ad5ed212ee96a858bc9669abe0e1ec59f381e61a505ef1ecce836"
 
 build:
-  number: 0
+  number: 1
   script:
     content:
       - if: linux
@@ -34,7 +34,7 @@ requirements:
     - "${{ stdlib('c') }}"
     - cmake
     - ninja
-    - pkg-config
+    - pkgconf
 
   host:
     - openssl >=3
