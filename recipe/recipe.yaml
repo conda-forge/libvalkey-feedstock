@@ -34,7 +34,7 @@ requirements:
     - "${{ stdlib('c') }}"
     - cmake
     - ninja
-    - pkg-config
+    - pkgconf
 
   host:
     - openssl >=3
